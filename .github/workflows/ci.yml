@@ -1,0 +1,21 @@
+name: CI Exam
+
+on:
+  push:
+    branches:
+      - main
+  workflow_dispatch:
+
+jobs:
+  pipeline:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Build
+        run: echo "Compilation du projet"
+
+      - name: Test
+        run: echo "Execution des tests"
+
+      - name: Deploy
+        run: echo "Deploiement du projet"
